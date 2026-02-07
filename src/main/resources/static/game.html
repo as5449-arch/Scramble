@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Word Scramble</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Word Scramble</h1>
+        
+        <p class="instructions">Unscramble the word as fast as you can!</p>
+        
+        <div id="scrambled-word">Loading...</div>
+        
+        <input type="text" id="answer" placeholder="Type your answer...">
+        
+        <button onclick="checkAnswer()" class="submit-btn">SUBMIT</button>
+        
+        <p id="result">Complete! You solved it in __ seconds!</p>
+        
+        <button onclick="location.href='index.html'" class="back-btn">← Back</button>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
